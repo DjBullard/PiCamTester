@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dpkg -l)",
+      "Bash(pip3 list)",
+      "Bash(libcamera-hello --list-cameras)",
+      "Bash(dmesg)",
+      "Bash(rpicam-hello --list-cameras)",
+      "Bash(dpkg -L rpicam-apps-core)",
+      "Bash(python3 -c \"from picamera2 import Picamera2; print\\(''picamera2 OK''\\)\")",
+      "Bash(python3 -c \"from flask import Flask; print\\(''flask OK''\\)\")",
+      "Bash(python3 -c \"import ast; ast.parse\\(open\\(''/home/dustin/camcode/stream.py''\\).read\\(\\)\\); print\\(''Syntax OK''\\)\")",
+      "Bash(python3 -c \":*)"
+    ]
+  }
+}
